@@ -49,6 +49,7 @@ Using a compact **`735,361`-parameter (`2.8 MB`)** D4-equivariant, scale-invaria
 ```text
 .
 ├── README.md                 # Project overview and usage
+├── AGENTS.md                 # Research methodology, invariants, CUDA & GPU billing guide
 ├── EXPERIMENTS.md            # Complete chronological experiment log & root-cause analyses
 ├── Cargo.toml / build.rs     # Pure-Rust CPU crate (RelNet v2/v3, GridNet, N-tuple baseline)
 ├── src/
