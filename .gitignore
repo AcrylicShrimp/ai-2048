@@ -1,0 +1,22 @@
+# Regeneratable Rust & Python build / cache artifacts
+/target
+/gpu/fast2048/target
+**/__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.dll
+
+# Regeneratable training runs, checkpoints, and logs
+/runs
+/runs_gpu
+*.pt
+*.bin
+*.tmp
+
+# OS / editor noise
+.DS_Store
+
+# External research archive (kept untouched)
+/ai-2048-research
+/ai-2048-research-*.zip
